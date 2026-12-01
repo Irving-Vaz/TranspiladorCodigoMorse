@@ -10,7 +10,8 @@
     "build": "webpack",
     "dev": "webpack serve --open",
     "predeploy": "npm run build2",
-    "deploy": "gh-pages -d dist"
+    "deploy": "gh-pages -d dist",
+    "build2": "webpack --mode production"
   },
   "devDependencies": {
     "@babel/cli": "^8.0.4",
