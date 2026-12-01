@@ -2,14 +2,15 @@
   "name": "plantilla",
   "version": "1.0.0",
   "description": "Plantilla basado en ES",
-  "homepage": "",
+  "homepage": "https://github.com/Irving-Vaz/TranspiladorCodigoMorse",
   "license": "MIT",
   "author": "Irving",
   "main": "index.js",
   "scripts": {
     "build": "webpack",
     "dev": "webpack serve --open",
-    "predeploy": "npm run build"
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist"
   },
   "devDependencies": {
     "@babel/cli": "^8.0.4",
